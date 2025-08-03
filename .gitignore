@@ -1,0 +1,66 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+/dist
+/dist-ssr
+*.local
+
+# Chatbot and emotion service
+/chatbot-service/__pycache__
+/chatbot-service/*.pyc
+/chatbot-service/.env
+/chatbot-service/venv/
+/chatbot-service/.venv/
+/chatbot-service/env/
+
+/emotion-service/__pycache__
+/emotion-service/*.pyc
+/emotion-service/.env
+/emotion-service/venv/
+/emotion-service/.venv/
+/emotion-service/env/
+
+# Safehaven backend
+/safehaven-backend/node_modules
+/safehaven-backend/.env
+/safehaven-backend/.env.local
+/safehaven-backend/.env.development.local
+/safehaven-backend/.env.test.local
+/safehaven-backend/.env.production.local
+/safehaven-backend/npm-debug.log*
+/safehaven-backend/yarn-debug.log*
+/safehaven-backend/yarn-error.log*
+
+# Safehaven frontend
+/safehaven-frontend/node_modules
+/safehaven-frontend/.env
+/safehaven-frontend/.env.local
+/safehaven-frontend/.env.development.local
+/safehaven-frontend/.env.test.local
+/safehaven-frontend/.env.production.local
+/safehaven-frontend/npm-debug.log*
+/safehaven-frontend/yarn-debug.log*
+/safehaven-frontend/yarn-error.log*
+/safehaven-frontend/build
+
+# Misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env
+.env.*
+!.env.example
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log
+/coverage
+/coverage/
+/tmp
+/temp
+/thumbs.db

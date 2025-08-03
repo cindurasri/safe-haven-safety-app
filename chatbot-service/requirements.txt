@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+transformers
+torch
+fastapi
+uvicorn
+transformers
+torch
+langchain_ollama
+langchain_core
