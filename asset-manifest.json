@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.js": "/safe-haven-safety-app/static/js/main.a7cd20e1.js",
+    "main.js": "/safe-haven-safety-app/static/js/main.dad3d2d0.js",
     "static/media/Bot.png": "/safe-haven-safety-app/static/media/Bot.e43e4e2f07960c92af4b.png",
     "static/media/selfdefense.jpg": "/safe-haven-safety-app/static/media/selfdefense.2c407cfed3ad64b251f1.jpg",
     "static/media/emergencycontact.webp": "/safe-haven-safety-app/static/media/emergencycontact.e85623101200c9dc4027.webp",
@@ -11,9 +11,9 @@
     "static/media/aware.avif": "/safe-haven-safety-app/static/media/aware.9b11e3c488121828f525.avif",
     "static/media/safetytool.avif": "/safe-haven-safety-app/static/media/safetytool.c7186db1ea721cfbe352.avif",
     "index.html": "/safe-haven-safety-app/index.html",
-    "main.a7cd20e1.js.map": "/safe-haven-safety-app/static/js/main.a7cd20e1.js.map"
+    "main.dad3d2d0.js.map": "/safe-haven-safety-app/static/js/main.dad3d2d0.js.map"
   },
   "entrypoints": [
-    "static/js/main.a7cd20e1.js"
+    "static/js/main.dad3d2d0.js"
   ]
 }
